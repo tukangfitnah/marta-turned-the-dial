@@ -8,6 +8,7 @@ exactly the line below with no trailing newline, so the file character
 count equals the line character count.
 """
 
+# Revision note: Marta turned-the-dial premise — the alarm pleads innocence, not marriage counseling.
 import os
 import sys
 
